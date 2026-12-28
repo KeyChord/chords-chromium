@@ -1,0 +1,4 @@
+name = 'Microsoft Edge'
+
+[[import]]
+file = 'base.toml'

@@ -1,0 +1,4 @@
+name = 'Vivaldi'
+
+[[import]]
+file = 'base.toml'

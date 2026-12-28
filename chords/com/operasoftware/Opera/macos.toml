@@ -1,0 +1,4 @@
+name = 'Opera'
+
+[[import]]
+file = 'base.toml'

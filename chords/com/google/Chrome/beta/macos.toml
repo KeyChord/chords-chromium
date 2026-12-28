@@ -1,0 +1,4 @@
+name = 'Google Chrome Beta'
+
+[[import]]
+file = 'com/google/Chrome/macos.toml'

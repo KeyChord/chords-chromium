@@ -1,0 +1,4 @@
+name = 'Google Chrome Canary'
+
+[[import]]
+file = 'com/google/Chrome/macos.toml'
